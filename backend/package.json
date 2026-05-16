@@ -1,0 +1,17 @@
+{
+  "name": "meridian-bank-flag-server",
+  "version": "1.0.0",
+  "description": "LaunchDarkly feature flag backend for the Meridian Bank payments approval dashboard demo",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "@launchdarkly/node-server-sdk": "^9.10.0",
+    "@launchdarkly/observability-node": "^1.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.0",
+    "express": "^4.21.0"
+  }
+}
